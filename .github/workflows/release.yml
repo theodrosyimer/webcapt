@@ -12,6 +12,7 @@ concurrency: ${{ github.workflow }}-${{ github.ref }}
 jobs:
   release-and-publish:
     runs-on: ubuntu-latest
+    if: github.event.workflow_run.conclusion == 'success'
 
     permissions:
       contents: write
@@ -42,7 +43,7 @@ jobs:
           echo "NPM CLI version: $npm_version"
 
           # Verify trusted publishing support
-          [ "$(printf '%s\n' '11.5.1' '$npm_version' | sort -V | head -n1)" = "11.5.1" ] && {
+          [ "$(printf '%s\n' '11.5.1' "$npm_version" | sort -V | head -n1)" = "11.5.1" ] && {
             echo "✅ NPM CLI $npm_version supports trusted publishing"
           } || {
             echo "❌ Installation of latest NPM failed or version insufficient for trusted publishing"
