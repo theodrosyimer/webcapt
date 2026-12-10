@@ -13,7 +13,7 @@
   },
   "author": "Theodros Yimer",
   "license": "MIT",
-  "packageManager": "pnpm@10.33.2",
+  "packageManager": "pnpm@10.34.5",
   "bin": {
     "webcapt": "dist/index.js"
   },
