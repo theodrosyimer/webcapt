@@ -29,7 +29,7 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Lint package code
-        run: pnpm run lint
+        run: pnpm run lint:check
 
       - name: Build package
         run: pnpm run build

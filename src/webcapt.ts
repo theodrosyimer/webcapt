@@ -5,6 +5,24 @@ import { type GenerateImageOptions, generateImage } from './lib/generate/image.j
 import { type GeneratePdfOptions, generatePDF } from './lib/generate/pdf.js'
 import { closeBrowser } from './lib/utils/find-chrome.js'
 
+/** The paper and image formats the help text offers, checked where the command line gives them. */
+const PAPER_FORMATS = ['A4', 'letter'] as const satisfies ReadonlyArray<PaperFormat>
+const IMAGE_FORMATS = ['png', 'jpeg'] as const satisfies ReadonlyArray<ImageFormat>
+
+const isOneOf = <Format extends string>(
+  formats: ReadonlyArray<Format>,
+  value: string,
+): value is Format => formats.some((format) => format === value)
+
+/** The command line's format, refused with the ones it accepts when it is none of them. */
+const parseFormat = <Format extends string>(
+  formats: ReadonlyArray<Format>,
+  value: string,
+): Format => {
+  if (isOneOf(formats, value)) return value
+  throw new Error(`unknown format ${value}: use one of ${formats.join(', ')}`)
+}
+
 class Webcapt {
   constructor(readonly command: Command) {
     this.command
@@ -27,7 +45,7 @@ class Webcapt {
       .action((options: { url: string; output: string; format: string }) => {
         void this.pdf({
           url: options.url,
-          pdfOptions: { path: options.output, format: options.format as PaperFormat },
+          pdfOptions: { path: options.output, format: parseFormat(PAPER_FORMATS, options.format) },
         })
       })
 
@@ -46,7 +64,7 @@ class Webcapt {
           url: options.url,
           screenshotOptions: {
             path: options.output,
-            type: options.format as ImageFormat,
+            type: parseFormat(IMAGE_FORMATS, options.format),
           },
         })
       })

@@ -2,10 +2,10 @@ import { existsSync } from 'fs'
 
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 
-import { DELETE_TEST_FILES } from './cli.int.test.js'
-import { setup } from './setup.js'
 import { generatePDF } from '../src/lib/generate/pdf.js'
 import { closeBrowser, findChrome } from '../src/lib/utils/find-chrome.js'
+import { DELETE_TEST_FILES } from './cli.int.test.js'
+import { setup } from './setup.js'
 
 describe('Feature: PDF Generation', () => {
   const { setBaseDirectory } = setup()
@@ -16,6 +16,7 @@ describe('Feature: PDF Generation', () => {
       findChrome()
     } catch (error: unknown) {
       console.warn('Chrome not found - skipping browser tests', error)
+
       return
     }
   })

@@ -60,7 +60,7 @@ describe('Chrome Finding', () => {
     } catch (error) {
       // Chrome not installed - that's okay for CI environments
       expect(error).toBeInstanceOf(Error)
-      expect((error as Error).message).toContain('Chrome not found')
+      expect(error).toMatchObject({ message: expect.stringContaining('Chrome not found') })
     }
   })
 

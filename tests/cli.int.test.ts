@@ -2,9 +2,9 @@ import { existsSync } from 'fs'
 
 import { afterAll, describe, expect, it } from 'vitest'
 
-import { setup } from './setup.js'
 import { closeBrowser } from '../src/lib/utils/find-chrome.js'
 import { webcapt } from '../src/webcapt.js'
+import { setup } from './setup.js'
 
 export const DELETE_TEST_FILES = false
 

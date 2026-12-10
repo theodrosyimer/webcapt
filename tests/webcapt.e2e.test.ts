@@ -4,8 +4,8 @@ import { promisify } from 'util'
 
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 
-import { setup } from './setup.js'
 import { findChrome } from '../src/lib/utils/find-chrome.js'
+import { setup } from './setup.js'
 
 const execFileAsync = promisify(execFile)
 
@@ -20,6 +20,7 @@ describe('Webcapt CLI E2E', () => {
       findChrome()
     } catch (error: unknown) {
       console.warn('Chrome not found - skipping e2e tests', error)
+
       return
     }
   })
