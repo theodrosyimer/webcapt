@@ -54,7 +54,7 @@
   },
   "devDependencies": {
     "@release-it/conventional-changelog": "^11.0.0",
-    "@thyi/eslint-config": "^2.7.0",
+    "@thyi/eslint-config": "2.7.0",
     "@types/node": "^25.6.0",
     "@vitest/coverage-v8": "^4.1.5",
     "@vitest/ui": "^4.1.5",
