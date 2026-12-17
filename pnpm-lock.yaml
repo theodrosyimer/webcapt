@@ -170,7 +170,7 @@ importers:
         specifier: ^14.0.3
         version: 14.0.3
       puppeteer:
-        specifier: ^24.42.0
+        specifier: 24.43.1
         version: 24.43.1(bare-buffer@3.7.4)(supports-color@7.2.0)(typescript@6.0.3)
     devDependencies:
       '@release-it/conventional-changelog':
