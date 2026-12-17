@@ -41,7 +41,7 @@
     "format": "oxfmt",
     "link-cli": "(yarn unlink --global || true) && chmod 755 dist/index.js && yarn link --global",
     "lint": "oxlint --fix",
-    "release": "release-it --ci",
+    "release": "release-it",
     "test": "vitest --exclude \"**/*{int,e2e}.test.ts\" --reporter=verbose",
     "test:all": "vitest --reporter=verbose",
     "test:coverage": "vitest run --coverage",
@@ -51,15 +51,18 @@
     "test:ui": "vitest --coverage.enabled=true --ui",
     "ts:check": "tsc --noEmit",
     "format:check": "oxfmt --check",
-    "lint:check": "oxlint --type-aware --type-check --max-warnings=0"
+    "lint:check": "oxlint --type-aware --type-check --max-warnings=0",
+    "release:dry": "release-it --dry-run",
+    "release:first-publish": "release-it-config publish"
   },
   "dependencies": {
     "commander": "^14.0.3",
     "puppeteer": "^24.42.0"
   },
   "devDependencies": {
-    "@release-it/conventional-changelog": "^11.0.0",
+    "@release-it/conventional-changelog": "12.0.2",
     "@thyi/oxc-config": "4.4.2",
+    "@thyi/release-it-config": "2.0.0",
     "@types/node": "^25.6.0",
     "@vitest/coverage-v8": "^4.1.5",
     "@vitest/ui": "^4.1.5",
@@ -67,7 +70,7 @@
     "oxfmt": "0.64.0",
     "oxlint": "1.79.0",
     "oxlint-tsgolint": "7.0.2001",
-    "release-it": "^20.0.1",
+    "release-it": "21.1.3",
     "rimraf": "^6.1.3",
     "tsx": "^4.21.0",
     "typescript": "^6.0.3",
@@ -76,5 +79,5 @@
   "overrides": {
     "vite": "7.3.2"
   },
-  "packageManager": "pnpm@10.33.2"
+  "packageManager": "pnpm@12.11.2+sha512.25a51652a196785af5f28bda6dfe8dc582ebefa4ac1d180221ce1390231c5fb76637822ea4b6e4633ce74acdcb0a77f725af11bad38177fdeddaee818a955cb9"
 }

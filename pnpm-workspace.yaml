@@ -3,3 +3,9 @@ minimumReleaseAgeExclude:
   - '@thyi/*'
   - '@types/node'
   - typescript
+
+# Build scripts webcapt never ran under pnpm 10, which ignored them: puppeteer's Chrome
+# download (the tests find the system Chrome) and esbuild's binary check.
+allowBuilds:
+  esbuild: false
+  puppeteer: false
