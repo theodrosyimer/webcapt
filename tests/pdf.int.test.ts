@@ -36,9 +36,7 @@ describe('Feature: PDF Generation', () => {
 
       const result = await generatePDF({
         url: 'data:text/html,<h1>Test Page</h1><p>This is a test</p>',
-        pdfOptions: {
-          path: userInput,
-        },
+        pdfOptions: { path: userInput },
       })
 
       expect(result).toBe(output)
@@ -53,9 +51,7 @@ describe('Feature: PDF Generation', () => {
 
       await generatePDF({
         url: 'data:text/html,<h1>Test Page</h1><p>This is a test</p>',
-        pdfOptions: {
-          path: userInput,
-        },
+        pdfOptions: { path: userInput },
       })
 
       expect(existsSync(output)).toBe(true)
@@ -72,10 +68,7 @@ describe('Feature: PDF Generation', () => {
 
       const result = await generatePDF({
         url: 'data:text/html,<h1>Letter Format Test</h1>',
-        pdfOptions: {
-          path: userInput,
-          format: 'letter',
-        },
+        pdfOptions: { path: userInput, format: 'letter' },
       })
 
       expect(result).toBe(output)
@@ -90,10 +83,7 @@ describe('Feature: PDF Generation', () => {
 
       await generatePDF({
         url: 'data:text/html,<h1>Letter Format Test</h1>',
-        pdfOptions: {
-          path: userInput,
-          format: 'letter',
-        },
+        pdfOptions: { path: userInput, format: 'letter' },
       })
 
       expect(existsSync(output)).toBe(true)
@@ -129,9 +119,7 @@ describe('Feature: PDF Generation', () => {
 
       const result = await generatePDF({
         url: `data:text/html,${encodeURIComponent(complexHtml)}`,
-        pdfOptions: {
-          path: userInput,
-        },
+        pdfOptions: { path: userInput },
       })
 
       expect(result).toBe(output)
@@ -165,9 +153,7 @@ describe('Feature: PDF Generation', () => {
 
       await generatePDF({
         url: `data:text/html,${encodeURIComponent(complexHtml)}`,
-        pdfOptions: {
-          path: userInput,
-        },
+        pdfOptions: { path: userInput },
       })
 
       expect(existsSync(output)).toBe(true)
@@ -175,17 +161,11 @@ describe('Feature: PDF Generation', () => {
   })
 
   it('should do nothing when an input is not provided', async () => {
-    const { userInput } = arrange({
-      filename: '',
-      type: 'pdf',
-      extension: 'pdf',
-    })
+    const { userInput } = arrange({ filename: '', type: 'pdf', extension: 'pdf' })
 
     const result = await generatePDF({
       url: 'data:text/html,<h1>Auto Filename Test</h1>',
-      pdfOptions: {
-        path: userInput,
-      },
+      pdfOptions: { path: userInput },
     })
 
     expect(result).toBe('')
@@ -194,12 +174,7 @@ describe('Feature: PDF Generation', () => {
 
   it('should throw error for invalid URL', async () => {
     await expect(
-      generatePDF({
-        url: 'invalid-url',
-        pdfOptions: {
-          path: 'test-invalid',
-        },
-      }),
+      generatePDF({ url: 'invalid-url', pdfOptions: { path: 'test-invalid' } }),
     ).rejects.toThrow()
   })
 })

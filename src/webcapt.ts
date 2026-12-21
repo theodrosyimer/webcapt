@@ -72,10 +72,7 @@ class Webcapt {
 
   async pdf({ url, pdfOptions = {} }: GeneratePdfOptions): Promise<void> {
     try {
-      const outputPath = await generatePDF({
-        url,
-        pdfOptions,
-      })
+      const outputPath = await generatePDF({ url, pdfOptions })
       console.log(`Generated: ${outputPath}`)
       console.log('Done!')
     } catch (e) {
@@ -89,10 +86,7 @@ class Webcapt {
 
   async img({ url, screenshotOptions = {} }: GenerateImageOptions): Promise<void> {
     try {
-      const outputPath = await generateImage({
-        url,
-        screenshotOptions,
-      })
+      const outputPath = await generateImage({ url, screenshotOptions })
       console.log(`Generated: ${outputPath}`)
       console.log('Done!')
     } catch (e) {

@@ -2,15 +2,9 @@ import { type PDFOptions } from 'puppeteer'
 
 import { getChromeBrowser } from '../utils/find-chrome.js'
 
-const defaultPdfOptions = {
-  format: 'A4',
-  printBackground: true,
-} satisfies PDFOptions
+const defaultPdfOptions = { format: 'A4', printBackground: true } satisfies PDFOptions
 
-export type GeneratePdfOptions = {
-  url: string
-  pdfOptions?: PDFOptions
-}
+export type GeneratePdfOptions = { url: string; pdfOptions?: PDFOptions }
 
 export async function generatePDF({
   url,
@@ -24,10 +18,7 @@ export async function generatePDF({
     await page.emulateMediaType('screen')
 
     pdfOptions.path = pdfOptions.path ? `${pdfOptions.path}.pdf` : ''
-    await page.pdf({
-      ...defaultPdfOptions,
-      ...pdfOptions,
-    })
+    await page.pdf({ ...defaultPdfOptions, ...pdfOptions })
 
     return pdfOptions.path
   } finally {

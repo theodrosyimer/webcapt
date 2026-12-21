@@ -27,9 +27,7 @@ describe('Webcapt CLI', () => {
 
       await webcapt.pdf({
         url: 'data:text/html,<h1>Default PDF Format</h1>',
-        pdfOptions: {
-          path: userInput,
-        },
+        pdfOptions: { path: userInput },
       })
 
       expect(existsSync(output)).toBe(true)

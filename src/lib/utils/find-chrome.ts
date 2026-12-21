@@ -1,12 +1,12 @@
-import puppeteer, { type Browser } from 'puppeteer'
+import { type Browser, launch } from 'puppeteer'
 
 import { type FsPort, nodeFs } from './fs.js'
 
 export let chromeBrowser: Browser | null = null
+
 export async function getChromeBrowser() {
-  chromeBrowser ??= await puppeteer.launch({
-    executablePath: findChrome(),
-  })
+  chromeBrowser ??= await launch({ executablePath: findChrome() })
+
   return chromeBrowser
 }
 

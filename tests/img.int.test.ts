@@ -134,10 +134,7 @@ describe('Feature: Image Generation', () => {
 
   it('should throw error for invalid URL', async () => {
     await expect(
-      generateImage({
-        url: 'invalid-url',
-        screenshotOptions: { path: 'test-invalid' },
-      }),
+      generateImage({ url: 'invalid-url', screenshotOptions: { path: 'test-invalid' } }),
     ).rejects.toThrow()
   })
 })

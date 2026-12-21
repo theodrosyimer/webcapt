@@ -31,10 +31,7 @@ export const setup = () => {
             testFiles.push(`${modifiedBaseDir}/${filename}.${extension}`)
             const userInput = `${modifiedBaseDir}/${filename}`
 
-            return {
-              userInput,
-              output: `${userInput}.${extension}`,
-            }
+            return { userInput, output: `${userInput}.${extension}` }
           }
           testFiles.push(`${modifiedBaseDir}/${filename}.${extension}`)
           const userInput = `${modifiedBaseDir}/${filename}`
