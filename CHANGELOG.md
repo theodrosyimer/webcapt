@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.1.4](https://github.com/theodrosyimer/webcapt/compare/1.1.3...1.1.4) (2026-12-22)
+
+### 🐛 Bug Fixes
+
+* **deps:** pin dependency puppeteer to 24.43.1 ([#11](https://github.com/theodrosyimer/webcapt/issues/11)) ([f6c91a2](https://github.com/theodrosyimer/webcapt/commit/f6c91a2b5d2b7fba21aac9c74e3b79ccb5cc4483))
+
+### 💎 Style Changes
+
+* single-quote the release age exclusions ([84ca4b1](https://github.com/theodrosyimer/webcapt/commit/84ca4b1a9a2eccafb11d6f4fc7f3777f0550e1a4))
+
 ## [1.1.3](https://github.com/theodrosyimer/webcapt/compare/1.1.2...1.1.3) (2026-04-25)
 
 ## [1.1.2](https://github.com/theodrosyimer/webcapt/compare/1.1.1...1.1.2) (2026-04-25)
