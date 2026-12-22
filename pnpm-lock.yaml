@@ -180,8 +180,8 @@ importers:
         specifier: 4.10.0
         version: 4.10.0(@typescript-eslint/utils@8.75.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(oxfmt@0.82.0)(oxlint-tsgolint@7.0.2009)(oxlint@1.97.0(oxlint-tsgolint@7.0.2009))(supports-color@7.2.0)(tailwindcss@4.3.5)(turbo@2.11.14)(typescript@6.0.3)
       '@thyi/release-it-config':
-        specifier: 4.1.0
-        version: 4.1.0
+        specifier: 5.0.0
+        version: 5.0.0
       '@types/node':
         specifier: ^25.6.0
         version: 25.9.13
@@ -1202,8 +1202,8 @@ packages:
       typescript:
         optional: true
 
-  '@thyi/contract@1.0.1':
-    resolution: {integrity: sha512-GdAxatQ0i8aD4nOexYGz+NwEDxJKjKsKXCCjG1Den0GZslSehvnEe/6xTAd0iNv7Z9Y80XdLYFZ69YbxSc/IAg==}
+  '@thyi/contract@2.1.0':
+    resolution: {integrity: sha512-5fufPnRlP0E2cKVqDkvqcGLzywC4M1hBXLRsjWJclbiV8VllMsxJA5sTXt5Vutz3ThT/yu0Ixt0R67k/tJJfag==}
     engines: {node: '>=24.14.1'}
     hasBin: true
 
@@ -1227,8 +1227,8 @@ packages:
       typescript:
         optional: true
 
-  '@thyi/release-it-config@4.1.0':
-    resolution: {integrity: sha512-Hju9gCPiyzk4ZfSdjRV26/9z5BuWwk3g9Z/DZpbjIyJTC1HMV8zI68CdcGb9xDrMY9Y2RwvvwuaAya6eFLooTQ==}
+  '@thyi/release-it-config@5.0.0':
+    resolution: {integrity: sha512-ayc5RNnuAoIL7q4TC/knFv6haNwx4q/yIa4rRd1JHqABGZ947aE42NBN93IcKE8XDwZxG3bHgfAUM7c906orPg==}
     engines: {node: '>=24.14.1'}
     hasBin: true
 
@@ -3875,7 +3875,7 @@ snapshots:
       - '@typescript/native'
       - supports-color
 
-  '@thyi/contract@1.0.1':
+  '@thyi/contract@2.1.0':
     dependencies:
       yaml: 2.9.1
       zod: 4.6.7
@@ -3911,9 +3911,9 @@ snapshots:
       - supports-color
       - turbo
 
-  '@thyi/release-it-config@4.1.0':
+  '@thyi/release-it-config@5.0.0':
     dependencies:
-      '@thyi/contract': 1.0.1
+      '@thyi/contract': 2.1.0
       yaml: 2.9.1
       zod: 4.6.7
 

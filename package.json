@@ -53,7 +53,7 @@
     "format:check": "oxfmt --check",
     "lint:check": "oxlint --type-aware --type-check --max-warnings=0",
     "release:dry": "release-it --dry-run",
-    "release:first-publish": "release-it-config publish"
+    "release:first-publish": "release-it-config publish --text"
   },
   "dependencies": {
     "commander": "^14.0.3",
@@ -62,7 +62,7 @@
   "devDependencies": {
     "@release-it/conventional-changelog": "12.0.2",
     "@thyi/oxc-config": "4.10.0",
-    "@thyi/release-it-config": "4.1.0",
+    "@thyi/release-it-config": "5.0.0",
     "@types/node": "^25.6.0",
     "@vitest/coverage-v8": "5.1.2",
     "@vitest/ui": "5.1.2",
