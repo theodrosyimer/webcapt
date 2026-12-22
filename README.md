@@ -155,28 +155,32 @@ pnpm build-link
 
 ### Run tests
 
+Each test sits beside the code it tests. The integration and end-to-end tests start Chrome, which must
+be installed.
+
 **Unit tests**
 
 ```sh
-pnpm test
+pnpm test:unit
 ```
 
 **Integration tests**
 
 ```sh
-pnpm run test:int
+pnpm test:integration
 ```
 
 **End to end tests**
 
 ```sh
-pnpm run test:e2e
+pnpm test:e2e
 ```
 
-**Full test suite**
+**With a coverage report, or in the browser**
 
 ```sh
-pnpm run test:all
+pnpm test:coverage
+pnpm test:ui
 ```
 
 ### Submit a pull request

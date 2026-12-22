@@ -4,8 +4,8 @@ import { promisify } from 'util'
 
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 
-import { findChrome } from '../src/lib/utils/find-chrome.js'
-import { setup } from './setup.js'
+import { setup } from './lib/generate/generated-files.fixture.js'
+import { findChrome } from './lib/utils/find-chrome.js'
 
 const execFileAsync = promisify(execFile)
 

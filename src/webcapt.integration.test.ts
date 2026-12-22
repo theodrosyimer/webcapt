@@ -2,11 +2,9 @@ import { existsSync } from 'fs'
 
 import { afterAll, describe, expect, it } from 'vitest'
 
-import { closeBrowser } from '../src/lib/utils/find-chrome.js'
-import { webcapt } from '../src/webcapt.js'
-import { setup } from './setup.js'
-
-export const DELETE_TEST_FILES = false
+import { DELETE_TEST_FILES, setup } from './lib/generate/generated-files.fixture.js'
+import { closeBrowser } from './lib/utils/find-chrome.js'
+import { webcapt } from './webcapt.js'
 
 describe('Webcapt CLI', () => {
   const { setBaseDirectory } = setup()

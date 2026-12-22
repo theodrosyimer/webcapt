@@ -2,10 +2,9 @@ import { existsSync } from 'fs'
 
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 
-import { generatePDF } from '../src/lib/generate/pdf.js'
-import { closeBrowser, findChrome } from '../src/lib/utils/find-chrome.js'
-import { DELETE_TEST_FILES } from './cli.int.test.js'
-import { setup } from './setup.js'
+import { closeBrowser, findChrome } from '../utils/find-chrome.js'
+import { DELETE_TEST_FILES, setup } from './generated-files.fixture.js'
+import { generatePDF } from './pdf.js'
 
 describe('Feature: PDF Generation', () => {
   const { setBaseDirectory } = setup()

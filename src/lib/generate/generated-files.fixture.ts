@@ -2,6 +2,8 @@ import { existsSync, mkdirSync, unlinkSync } from 'fs'
 
 const TEST_BASE_DIR = 'generated-test-files'
 
+export const DELETE_TEST_FILES = false
+
 export const setup = () => {
   const baseDir = TEST_BASE_DIR
   const testFiles: Array<string> = []

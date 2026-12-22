@@ -1,18 +1,28 @@
-import { configDefaults, coverageConfigDefaults, defineConfig } from 'vitest/config'
+import { getTddTestReport } from '@thyi/test-config'
+import { coverageConfigDefaults, defineConfig } from 'vitest/config'
+
+const reporters = process.env['CI'] ? ['default', 'github-actions'] : ['default']
 
 export default defineConfig({
+  // Every resolver selects the source condition: the projects through their factories, the root
+  // graph through this copy
+  resolve: { conditions: ['@repo/source'] },
   test: {
-    globals: true,
-    environment: 'node',
-    testTimeout: 40000,
-    hookTimeout: 40000,
-    reporters: ['default', 'html'],
+    reporters,
+    // The report the tdd plugin reads: Vitest takes a run's reporters from this config alone,
+    // never from a project's, so a run through it, test:related's, writes the report here
+    ...getTddTestReport('root'),
     coverage: {
       provider: 'v8',
       reportsDirectory: './coverage',
-      exclude: [...coverageConfigDefaults.exclude, '.vitest', './src/index.ts'],
+      reporter: ['text', 'html', 'lcov'],
+      exclude: [
+        ...coverageConfigDefaults.exclude,
+        '**/*.config.ts',
+        '**/fixtures/**',
+        '**/generated/**',
+      ],
     },
-    include: ['**/*.test.ts'],
-    exclude: [...configDefaults.exclude, 'coverage'],
+    projects: ['vitest.config.unit.ts', 'vitest.config.integration.ts', 'vitest.config.e2e.ts'],
   },
 })

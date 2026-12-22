@@ -27,6 +27,12 @@
     "noPropertyAccessFromIndexSignature": true,
     "noImplicitOverride": true
   },
-  "include": ["src", "vitest.config.ts", "eslint.config.js", "prettier.config.ts", "tests"],
+  "include": [
+    "src",
+    "vitest.config.ts",
+    "vitest.config.unit.ts",
+    "vitest.config.integration.ts",
+    "vitest.config.e2e.ts"
+  ],
   "exclude": ["node_modules", "dist"]
 }

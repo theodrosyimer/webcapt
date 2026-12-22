@@ -155,3 +155,5 @@ generated-test-files
 # ignore .vscode.
 !.vscode/
 !.vscode/**
+.stryker-tmp/
+reports/

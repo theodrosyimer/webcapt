@@ -2,10 +2,9 @@ import { existsSync } from 'fs'
 
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 
-import { generateImage } from '../src/lib/generate/image.js'
-import { closeBrowser, findChrome } from '../src/lib/utils/find-chrome.js'
-import { DELETE_TEST_FILES } from './cli.int.test.js'
-import { setup } from './setup.js'
+import { closeBrowser, findChrome } from '../utils/find-chrome.js'
+import { DELETE_TEST_FILES, setup } from './generated-files.fixture.js'
+import { generateImage } from './image.js'
 
 describe('Feature: Image Generation', () => {
   const { setBaseDirectory } = setup()
