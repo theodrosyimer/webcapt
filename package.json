@@ -64,7 +64,7 @@
   },
   "dependencies": {
     "commander": "15.1.0",
-    "puppeteer": "24.43.1"
+    "puppeteer": "26.3.0"
   },
   "devDependencies": {
     "@fast-check/poisoning": "0.3.1",
