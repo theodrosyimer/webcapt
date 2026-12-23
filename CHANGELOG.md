@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.5](https://github.com/theodrosyimer/webcapt/compare/1.1.4...1.1.5) (2026-12-23)
+
+### 🐛 Bug Fixes
+
+* **deps:** update commander to 15.1.0 ([12f99b5](https://github.com/theodrosyimer/webcapt/commit/12f99b51861c2b2cccff453d324a6acb95cf7b1f))
+
 ## [1.1.4](https://github.com/theodrosyimer/webcapt/compare/1.1.3...1.1.4) (2026-12-22)
 
 ### 🐛 Bug Fixes
