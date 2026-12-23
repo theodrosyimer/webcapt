@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.6](https://github.com/theodrosyimer/webcapt/compare/1.1.5...1.1.6) (2026-12-23)
+
+### 🐛 Bug Fixes
+
+* **deps:** update puppeteer to 26.3.0 ([4815cc3](https://github.com/theodrosyimer/webcapt/commit/4815cc363ddc8ad997804c3b12db5e33f7ff8c18))
+
 ## [1.1.5](https://github.com/theodrosyimer/webcapt/compare/1.1.4...1.1.5) (2026-12-23)
 
 ### 🐛 Bug Fixes
