@@ -63,7 +63,7 @@
     "verify:pre-commit:run": "pnpm run --sequential --no-bail \"/^(ts:check|lint:check|test:unit)$/\" && pnpm test:mutation:incremental"
   },
   "dependencies": {
-    "commander": "^14.0.3",
+    "commander": "15.1.0",
     "puppeteer": "24.43.1"
   },
   "devDependencies": {
